@@ -9,10 +9,11 @@ I've spent 20+ years in transportation, logistics, and supply chain operations: 
 ---
 
 ## 📂 Projects
-- **[Trade & Transportation Scorecard](https://github.com/riveramm/trade-transportation-dashboard)** (Power BI, Excel): where export shipments get delayed, held at customs, or overbilled, and which brokers and carriers are driving it.
+- **[Trade & Transportation Scorecard](https://github.com/riveramm/trade-transportation-dashboard)** (Power BI, Excel, SQL): where export shipments get delayed, held at customs, or overbilled, and which brokers and carriers are driving it. Includes ten SQL queries with joins, CTEs and window functions.
 - **[Freight KPI Analytics](https://github.com/riveramm/freight-kpi-analytics)** (Python, SQL): data quality checks and carrier KPIs by mode, including cost per shipment, on-time %, damage rate, and accessorial share, with tests.
+- **[Freight Invoice Audit](https://github.com/riveramm/freight-invoice-audit)** (Python): cleans messy carrier invoices and flags duplicates, rates over quote, fuel overcharges, unapproved accessorials, and totals that don't add up, with tests.
 
-*Both projects use sample data. All carriers, shipments, and costs are fictional.*
+*All projects use sample data. All carriers, shipments, and costs are fictional.*
 
 ## 🚚 What I bring from the field
 - **Cost savings:** consistently delivered transportation savings through lane, mode and cost-to-serve analysis
