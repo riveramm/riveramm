@@ -10,8 +10,11 @@ I've spent 20+ years in transportation, logistics, and supply chain operations: 
 
 ## 📂 Projects
 - **[Trade & Transportation Scorecard](https://github.com/riveramm/trade-transportation-dashboard)** (Power BI, Excel, SQL): where export shipments get delayed, held at customs, or overbilled, and which brokers and carriers are driving it. Includes ten SQL queries with joins, CTEs and window functions.
-- **[Freight KPI Analytics](https://github.com/riveramm/freight-kpi-analytics)** (Python, SQL): data quality checks and carrier KPIs by mode, including cost per shipment, on-time %, damage rate, and accessorial share, with tests.
 - **[Freight Invoice Audit](https://github.com/riveramm/freight-invoice-audit)** (Python): cleans messy carrier invoices and flags duplicates, rates over quote, fuel overcharges, unapproved accessorials, and totals that don't add up, with tests.
+- **[Trade Compliance Control Tower](https://github.com/riveramm/trade-compliance-control-tower)** (Python): customs delays and early warnings before shipments are held, plus an HS code study list and a test set for checking classifications.
+- **[Pallet Logistics Cost Analysis](https://github.com/riveramm/pallet-logistics-cost-analysis)** (Excel, Power BI, SQL, Python): lane costs against market rates, a carrier scorecard for deliveries and collections, and a yearly savings model.
+- **[Freight Control Tower](https://github.com/riveramm/freight-control-tower)** (SQL, Python, Power BI): 90 days of freight across four distribution centers, with ten SQL queries for on-time delivery, carriers, lanes, detention and stock-out risk.
+- **[Freight KPI Analytics](https://github.com/riveramm/freight-kpi-analytics)** (Python, SQL): data quality checks and carrier KPIs by mode, including cost per shipment, on-time %, damage rate, and accessorial share, with tests.
 
 *All projects use sample data. All carriers, shipments, and costs are fictional.*
 
