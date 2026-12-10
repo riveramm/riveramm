@@ -1,5 +1,3 @@
-
-
 # Hi, I'm Melanie Rivera 👋
 
 **Logistics & operations professional building data analytics skills**
@@ -10,38 +8,30 @@ I've spent 20+ years in transportation, logistics, and supply chain operations: 
 
 ---
 
-## 🔧 What I bring
-- **SAP & WMS:** enhancement rollouts, user acceptance testing (UAT), go-live support
-- **Shipment & OTIF tracking:** turning operations data into visibility and decisions
-- **Process improvement:** Lean Six Sigma Green Belt, ISO 9001
-- **Logistics operations:** fleet management, fuel cost control, international shipping (SAP GTS)
+## 📂 Projects
+- **[Trade & Transportation Scorecard](https://github.com/riveramm/trade-transportation-dashboard)** (Power BI, Excel): where export shipments get delayed, held at customs, or overbilled, and which brokers and carriers are driving it.
+- **[Freight KPI Analytics](https://github.com/riveramm/freight-kpi-analytics)** (Python, SQL): data quality checks and carrier KPIs by mode, including cost per shipment, on-time %, damage rate, and accessorial share, with tests.
+
+*Both projects use sample data. All carriers, shipments, and costs are fictional.*
 
 ## 🚚 What I bring from the field
-- **Cost savings:** consistently delivered transportation savings through lane, mode
-  and cost-to-serve analysis
-- **On-time performance:** kept on-time pickup and delivery consistently high across a
-  multi-state network
-- **Shipment exceptions & SAP troubleshooting:** tracked down missing and late
-  shipments and fixed delivery and post goods issue (PGI) errors across multiple
-  SAP systems, including S/4HANA and dangerous goods (hazmat) shipments
-- **SAP & WMS:** daily user of SAP EWM, S/4HANA and GTS; supported enhancement rollouts
-  with user acceptance testing (UAT) and go-live support
-- **International shipping:** customs documentation in SAP GTS and freight forwarder
-  coordination
+- **Cost savings:** consistently delivered transportation savings through lane, mode and cost-to-serve analysis
+- **On-time performance:** kept on-time pickup and delivery consistently high across a multi-state network
+- **Shipment exceptions & SAP troubleshooting:** tracked down missing and late shipments and fixed delivery and post goods issue (PGI) errors across multiple SAP systems, including S/4HANA and dangerous goods (hazmat) shipments
+- **SAP & WMS:** daily user of SAP EWM, S/4HANA and GTS; supported enhancement rollouts with user acceptance testing (UAT) and go-live support
+- **International shipping:** customs documentation in SAP GTS and freight forwarder coordination
+- **Fleet operations:** fleet management and fuel cost control
 - **Safety & compliance:** DOT, CSA and EPA programs; Lean Six Sigma Green Belt; ISO 9001
 
 ## 📊 Data & AI tools
 - **Excel:** pivot tables, lookups, dashboards
 - **Power BI** and **SQL:** retrieving data, building dashboards, telling the story
-- **Python:** learning
+- **Python:** pandas, matplotlib, and pytest for data checks and KPI reporting
 - **AI (Claude):** speeding up analysis, reporting and everyday workflows
 
-## 📊 What I'm learning
-- Data Analytics Certificate Linkedin Learning *(in progress)*
-- Excel (pivot tables, lookups, dashboards)
-- SQL
-- Tableau / Power Bi
-
+## 📚 What I'm learning
+- Data Analytics Certificate, LinkedIn Learning *(in progress)*
+- Tableau
 
 ## 📫 Connect with me
 - LinkedIn: [linkedin.com/in/melanies926](https://www.linkedin.com/in/melanies926/)
