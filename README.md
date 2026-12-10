@@ -35,6 +35,7 @@ I've spent 20+ years in transportation, logistics, and supply chain operations: 
 - **AI (Claude):** speeding up analysis, reporting and everyday workflows
 
 ## 📚 What I'm learning
+- Working toward a Bachelor of Applied Science in Computing Technology and Software Development, Valencia College
 - Data Analytics Certificate, LinkedIn Learning *(in progress)*
 - Tableau
 
