@@ -15,6 +15,7 @@ I've spent 20+ years in transportation, logistics, and supply chain operations: 
 - **[Pallet Logistics Cost Analysis](https://github.com/riveramm/pallet-logistics-cost-analysis)** (Excel, Power BI, SQL, Python): lane costs against market rates, a carrier scorecard for deliveries and collections, and a yearly savings model.
 - **[Freight Control Tower](https://github.com/riveramm/freight-control-tower)** (SQL, Python, Power BI): 90 days of freight across four distribution centers, with ten SQL queries for on-time delivery, carriers, lanes, detention and stock-out risk.
 - **[Freight KPI Analytics](https://github.com/riveramm/freight-kpi-analytics)** (Python, SQL): data quality checks and carrier KPIs by mode, including cost per shipment, on-time %, damage rate, and accessorial share, with tests.
+- **[Metro Parking Transportation Budget](https://github.com/riveramm/metro-parking-transportation-budget)** (Excel): budget against actual, KPIs, a year-over-year cost bridge, monthly trends and an RFP feasibility test for a transportation department.
 
 *All projects use sample data. All carriers, shipments, and costs are fictional.*
 
