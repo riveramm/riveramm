@@ -37,7 +37,6 @@ I've spent 20+ years in transportation, logistics, and supply chain operations: 
 ## 📚 What I'm learning
 - Working toward a Bachelor of Applied Science in Computing Technology and Software Development, Valencia College
 - Data Analytics Certificate, LinkedIn Learning *(in progress)*
-- Tableau
 
 ## 📫 Connect with me
 - LinkedIn: [linkedin.com/in/melanies926](https://www.linkedin.com/in/melanies926/)
