@@ -39,3 +39,6 @@ I've spent 20+ years in transportation, logistics, and supply chain operations: 
 
 ## 📫 Connect with me
 - LinkedIn: [linkedin.com/in/melanies926](https://www.linkedin.com/in/melanies926/)
+
+---
+© 2026 Melanie Rivera. All rights reserved. Projects are shared as a portfolio for viewing. Please don't copy, reuse or redistribute them without permission.
